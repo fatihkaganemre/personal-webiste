@@ -16,7 +16,7 @@ function Header() {
           </div>
           <div className="col-10 col-sm-8 col-lg-6">
             <img
-              src="./images/Profile.jpg"
+              src="/images/Profile.png"
               className="d-block mx-lg-auto img-fluid header-profile-img"
               alt="Profile"
               loading="lazy"
