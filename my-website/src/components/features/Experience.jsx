@@ -7,12 +7,12 @@ const experiences = [
     role: "Senior iOS Developer",
     period: "Krakow, Poland | Aug 2024 – Present",
     description: [
-      "Own My Account and Intents features from research and planning through implementation, analytics, QA handoff, and resolution of QA findings, collaborating with product managers, architects, and engineers.",
+      "Use Codex, GitHub Copilot, and role-based multi-agent workflows for implementation, testing, and reviews; manage branches with GitLab CLI, verify AI output, and independently review teammates' code.",
+      "Serve as release captain for multiple releases, coordinating scope and readiness with developers and product managers and managing the CI release process.",
       "Improve CI workflows and refactor critical code; present this work in two internal talks while helping unify multiple apps in a shared codebase.",
       "Build modular iOS features with SwiftUI and Swift Package Manager across the Vegas, ES, and UK apps.",
-      "Serve as release captain for multiple releases, coordinating scope and readiness with developers and product managers and managing the CI release process.",
+      "Implemented and delivered key iOS features, including App Intents and the My Account user flow. Collaborated with product managers, architects, and engineers on planning, analytics, and QA.",
       "Deliver features as part of a 12-person iOS team.",
-      "Use Codex, GitHub Copilot, and role-based multi-agent workflows for implementation, testing, and reviews; manage branches with GitLab CLI, verify AI output, and independently review teammates' code.",
     ],
   },
   {
