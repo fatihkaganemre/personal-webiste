@@ -48,7 +48,7 @@ function Hobbies() {
       <div className="container">
         <Link to="/" className="back-btn">← Back to Home</Link>
 
-        <h1 className="dm-serif-font text-center">Hobbies</h1>
+        <h1 className="heading-font text-center">Hobbies</h1>
         <hr />
 
         <div className="hobbies-grid">

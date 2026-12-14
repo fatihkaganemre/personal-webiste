@@ -1,20 +1,22 @@
- 
- .warning {
-   color: rgb(202, 29, 29);
- }
-
- .dm-serif-font {
-    font-family: "DM Serif Display", serif;
-    font-weight: 400;
-    font-style: normal;
- }
-
- .noto-serif-font {
-  font-family: "Source Serif 4", serif;
-  font-optical-sizing: auto;
-  font-weight: 300;
-  font-style: normal;
+:root {
+  --night: #10243a;
+  --header-bg: #405d72;
+  --mint: #77ebcf;
+  --paper: #f6f8f8;
+  --bs-body-font-family: "Manrope", system-ui, sans-serif;
+  --bs-body-bg: var(--paper);
 }
 
+.warning {
+  color: rgb(202, 29, 29);
+}
 
+.heading-font {
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
 
+.body-font {
+  font-weight: 400;
+  line-height: 1.65;
+}

@@ -1,15 +1,15 @@
 import { NavLink } from "react-router-dom";
 
 function LinksBar() {
-  const linkStyle = { color: "#57b5f8" };
+  const linkStyle = { color: "var(--mint)" };
 
   return (
     <section
       className="links-bar"
-      style={{ backgroundColor: "#405D72", color: "white" }}
+      style={{ backgroundColor: "var(--header-bg)", color: "white" }}
     >
       <div className="container">
-        <ul className="nav justify-content-lg-center justify-content-sm-left dm-serif-font">
+        <ul className="nav justify-content-lg-center justify-content-sm-left heading-font">
           <li className="nav-item">
             <a
               className="nav-link mb-2"
@@ -42,12 +42,6 @@ function LinksBar() {
             >
               Hobbies
             </NavLink>
-          </li>
-
-          <li className="nav-item">
-            <a href="/baglamator/" className="nav-link mb-2" style={linkStyle}>
-              Baglamator
-            </a>
           </li>
         </ul>
       </div>

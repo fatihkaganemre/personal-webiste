@@ -63,8 +63,8 @@ function Contact() {
     <section className="contact" id="contact">
       <div className="container">
         <div className="contact-hero">
-          <h1 className="dm-serif-font">Get in Touch</h1>
-          <p className="noto-serif-font">
+          <h1 className="heading-font">Get in Touch</h1>
+          <p className="body-font">
             Have a project in mind or just want to say hello? I'd love to hear from you.
           </p>
         </div>
@@ -74,14 +74,14 @@ function Contact() {
           <div className="contact-info">
             <div className="info-block">
               <span className="info-label">Response time</span>
-              <span className="info-value noto-serif-font">Usually within 24 hours</span>
+              <span className="info-value body-font">Usually within 24 hours</span>
             </div>
             <div className="info-block">
               <span className="info-label">Availability</span>
-              <span className="info-value noto-serif-font">Open to new projects</span>
+              <span className="info-value body-font">Open to new projects</span>
             </div>
             <div className="info-divider" />
-            <p className="info-note noto-serif-font">
+            <p className="info-note body-font">
               Whether it's a full-stack web app, an iOS project, or something in between —
               feel free to reach out.
             </p>
@@ -94,8 +94,8 @@ function Contact() {
                 <div className="success-icon">
                   <CheckIcon />
                 </div>
-                <h3 className="dm-serif-font">Message sent!</h3>
-                <p className="noto-serif-font">Thanks for reaching out. I'll get back to you soon.</p>
+                <h3 className="heading-font">Message sent!</h3>
+                <p className="body-font">Thanks for reaching out. I'll get back to you soon.</p>
                 <button className="contact-btn" onClick={() => setStatus("idle")}>
                   Send another
                 </button>
@@ -149,7 +149,7 @@ function Contact() {
                 </div>
 
                 {status === "error" && (
-                  <p className="form-error noto-serif-font">{errorMsg}</p>
+                  <p className="form-error body-font">{errorMsg}</p>
                 )}
 
                 <button

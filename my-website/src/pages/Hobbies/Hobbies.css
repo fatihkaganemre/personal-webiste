@@ -1,7 +1,7 @@
 /* PAGE */
 .hobbies-page {
   min-height: 100vh;
-  background-color: #405d72;
+  background-color: var(--night);
   padding: 40px 0;
   color: white;
 }
@@ -10,7 +10,7 @@
 .back-btn {
   display: inline-block;
   margin-bottom: 20px;
-  color: #57b5f8;
+  color: var(--mint);
   text-decoration: none;
   font-weight: 500;
 }
@@ -84,14 +84,4 @@
 
 .hobby-btn:hover {
   background-color: #2f4556;
-}
-
-/* FONTS */
-.dm-serif-font {
-  font-family: "DM Serif Display", serif;
-}
-
-.noto-serif-font {
-  font-family: "Source Serif 4", serif;
-  font-weight: 300;
 }

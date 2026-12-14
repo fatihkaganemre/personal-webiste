@@ -8,6 +8,23 @@
 }
 
 .header {
-  background: #405D72;
+  background: var(--header-bg);
   color: white;
+}
+
+.header h1 {
+  color: #f8f6f0;
+}
+
+.header .heading-font,
+.links-bar .heading-font {
+  font-family: "DM Serif Display", serif;
+  font-weight: 400;
+  letter-spacing: normal;
+}
+
+.header .body-font {
+  font-family: "Source Serif 4", serif;
+  font-weight: 300;
+  line-height: 1.5;
 }

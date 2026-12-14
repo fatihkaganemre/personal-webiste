@@ -1,8 +1,8 @@
 import React from "react";
 import { Routes, Route } from "react-router-dom";
 import { Analytics } from "@vercel/analytics/react";
-import './App.css'
 import 'bootstrap/dist/css/bootstrap.min.css';
+import './App.css';
 import Hobbies from "./pages/Hobbies/Hobbies";
 import Home from "./components/Home";
 

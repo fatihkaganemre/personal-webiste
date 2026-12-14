@@ -5,8 +5,8 @@ function HobbyCard({ image, title, description, link }) {
     <div className="hobby-card">
       <img src={image} alt={title} />
       <div className="hobby-card-body">
-        <h5 className="dm-serif-font">{title}</h5>
-        <p className="noto-serif-font">{description}</p>
+        <h5 className="heading-font">{title}</h5>
+        <p className="body-font">{description}</p>
 
         {link && (
           <a
