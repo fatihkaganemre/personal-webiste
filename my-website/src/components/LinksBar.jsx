@@ -44,6 +44,11 @@ function LinksBar() {
             </NavLink>
           </li>
 
+          <li className="nav-item">
+            <a href="/baglamator/" className="nav-link mb-2" style={linkStyle}>
+              Baglamator
+            </a>
+          </li>
         </ul>
       </div>
     </section>

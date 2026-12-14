@@ -24,8 +24,9 @@ const projects = [
     tech: ["Swift 6", "SwiftUI", "MVVM", "AVFoundation", "Accelerate", "Swift Concurrency", "OpenAI Codex", "GitHub Copilot"],
     images: ["./images/Baglamator.jpg"],
     imageAlt: "Baglamator app icon",
-    link: "https://apps.apple.com/us/app/baglamator/id6826222131",
-    linkLabel: "View on App Store",
+    link: "/baglamator/",
+    linkLabel: "Explore Baglamator",
+    internalLink: true,
     wide: true,
     aiAssisted: true,
   },
@@ -123,8 +124,8 @@ function PortfolioCard({ project }) {
         {link && (
           <a
             href={link}
-            target="_blank"
-            rel="noopener noreferrer"
+            target={project.internalLink ? undefined : "_blank"}
+            rel={project.internalLink ? undefined : "noopener noreferrer"}
             className="portfolio-btn"
           >
             {project.linkLabel || "Visit Website"} <ArrowIcon />
